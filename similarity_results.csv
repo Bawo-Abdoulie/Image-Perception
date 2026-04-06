@@ -1,0 +1,41 @@
+dataset_image,generated_image,distance,similarity_score
+2006.png,2006-CI.jpeg,23.8,0.9768
+2002.png,2006-CI.jpeg,44.32,0.9576
+2006.png,2010-CI.jpeg,47.74,0.9544
+2002.png,2026-CI.jpeg,50.99,0.9515
+2006.png,2026-CI.jpeg,56.8,0.9462
+2026.png,2006-CI.jpeg,57.66,0.9455
+2002.png,2010-CI.jpeg,58.61,0.9446
+19914.png,2006-CI.jpeg,60.16,0.9432
+1998.png,2006-CI.jpeg,60.95,0.9425
+2026.png,2010-CI.jpeg,61.28,0.9423
+2010.jpeg,2006-CI.jpeg,62.96,0.9408
+19914.png,2010-CI.jpeg,64.07,0.9398
+1998.png,2026-CI.jpeg,64.52,0.9394
+2014.jpeg,2006-CI.jpeg,65.09,0.9389
+1990.png,2010-CI.jpeg,65.37,0.9386
+2014.jpeg,2026-CI.jpeg,66.29,0.9378
+1990.png,2006-CI.jpeg,66.61,0.9376
+2010.jpeg,2026-CI.jpeg,66.93,0.9373
+19914.png,2026-CI.jpeg,68.35,0.936
+2026.png,2026-CI.jpeg,69.76,0.9348
+1998.png,2010-CI.jpeg,74.21,0.9309
+1990.png,2026-CI.jpeg,75.36,0.9299
+2014.jpeg,2010-CI.jpeg,76.56,0.9289
+2022.png,2026-CI.jpeg,77.94,0.9277
+2018.png,2006-CI.jpeg,80.24,0.9257
+2022.png,2006-CI.jpeg,80.72,0.9253
+2010.jpeg,2010-CI.jpeg,83.27,0.9231
+2022.png,2010-CI.jpeg,83.62,0.9228
+2018.png,2026-CI.jpeg,86.78,0.9202
+2018.png,2010-CI.jpeg,92.99,0.9149
+2026.png,Casual chic in relaxed pose.png,93.63,0.9144
+2006.png,Casual chic in relaxed pose.png,98.27,0.9105
+1990.png,Casual chic in relaxed pose.png,99.25,0.9097
+19914.png,Casual chic in relaxed pose.png,103.45,0.9063
+2002.png,Casual chic in relaxed pose.png,105.16,0.9048
+2022.png,Casual chic in relaxed pose.png,110.05,0.9009
+2018.png,Casual chic in relaxed pose.png,111.82,0.8994
+2014.jpeg,Casual chic in relaxed pose.png,112.79,0.8986
+1998.png,Casual chic in relaxed pose.png,117.87,0.8946
+2010.jpeg,Casual chic in relaxed pose.png,118.53,0.894
